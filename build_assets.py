@@ -1,6 +1,7 @@
 from pathlib import Path
 from html import escape
 import random
+import base64
 P=Path(__file__).parent; A=P/'assets'; A.mkdir(exist_ok=True)
 IVORY='#f5f1e8'; INK='#202321'; RED='#b52b2d'
 STYLE='''<style>text{font-family:Arial,Helvetica,sans-serif}.serif{font-family:Georgia,'Times New Roman',serif}.mono{font-family:monospace}.leaf{animation:drift 15s linear infinite}.wind{stroke-dasharray:130 950;animation:wind 16s linear infinite}.grass{transform-box:fill-box;transform-origin:bottom center;animation:sway 6s ease-in-out infinite alternate}.mist{animation:mist 12s ease-in-out infinite alternate}@keyframes drift{0%{transform:translate(-100px,-15px) rotate(-15deg);opacity:0}10%,85%{opacity:.85}100%{transform:translate(250px,65px) rotate(65deg);opacity:0}}@keyframes wind{to{stroke-dashoffset:-1080}}@keyframes sway{to{transform:skewX(7deg)}}@keyframes mist{to{transform:translateX(45px);opacity:.35}}@media(prefers-reduced-motion:reduce){*{animation:none!important}}</style>'''
@@ -17,9 +18,9 @@ body=f'''<rect width="1200" height="560" fill="{IVORY}"/>{paper}
 <path d="M650 480Q779 395 899 422T1200 411V560H650Z" fill="#343e38" opacity=".7"/>
 <g class="mist" fill="none" stroke="{IVORY}" stroke-width="20" opacity=".6"><path d="M620 398Q861 360 1210 398"/><path d="M590 444Q834 412 1270 444"/></g>
 <g fill="none" stroke="#817e70" stroke-width="1" opacity=".35"><path class="wind" d="M520 110Q820 60 1190 120"/><path class="wind" d="M530 345Q820 280 1190 330"/></g>
-<!-- Original lone traveller silhouette, drawn for this profile. -->
-<g fill="{INK}"><path d="M945 302L957 286L976 283L998 301Z"/><path d="M957 304Q971 299 980 306L977 325L960 325Z"/><path d="M955 325Q969 317 982 326L997 379L980 390L988 436L975 439L964 391L956 440L943 440L947 385L936 377Z"/><path d="M947 335L919 371L926 376L957 350Z"/><path d="M980 333L1000 362L991 368L974 346Z"/><path d="M973 367L1044 420L1040 423L967 374Z"/></g>
-<path class="grass" d="M958 328Q1008 316 1045 332L1015 336L1030 346Q998 333 972 340Z" fill="{RED}"/>
+<!-- Detailed original ink illustration, embedded so GitHub image rendering is self-contained. -->
+<ellipse cx="940" cy="470" rx="59" ry="7" fill="#202321" opacity=".15"/>
+<image x="800" y="127" width="300" height="345" preserveAspectRatio="xMidYMax meet" href="data:image/webp;base64,{base64.b64encode((A/'samurai.webp').read_bytes()).decode()}"/>
 <text x="64" y="65" font-size="12" letter-spacing="4" fill="{RED}" class="mono">ASURAA777 / THE DEVELOPER'S PATH</text>
 <path d="M64 97H154" stroke="{RED}" stroke-width="3"/>
 <text x="59" y="198" font-size="83" font-weight="700" letter-spacing="-3" class="serif" fill="{INK}">ADARSH</text>

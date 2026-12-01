@@ -48,7 +48,7 @@ Quiet focus. Deliberate motion. Details that matter. I turn curiosity into softw
 <details>
 <summary>Behind the visual direction</summary>
 
-Inspired by **Ghost of Tsushima**: wind-driven motion, white pampas fields, red leaves, and cinematic contrast. Original SVG artwork in ivory, vermilion, and ink, with reduced-motion support.
+Inspired by **Ghost of Tsushima**: wind-driven motion, white pampas fields, red leaves, and cinematic contrast. Original animated SVG composition in ivory, vermilion, and ink, with an AI-generated ronin illustration and reduced-motion support.
 
 Art references from Sucker Punch: [Crafting the world of Tsushima](https://blog.playstation.com/2020/07/09/crafting-the-world-of-tsushima/) · [Wind and visual effects](https://blog.playstation.com/2021/01/12/how-stunning-visual-effects-bring-ghost-of-tsushima-to-life/) · [Red leaves and visual storytelling](https://blog.playstation.com/2018/06/11/mud-blood-and-steel-ghost-of-tsushima-gameplay-debut/).
 
