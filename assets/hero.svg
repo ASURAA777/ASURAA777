@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="480" viewBox="0 0 1200 480" role="img" aria-labelledby="title desc">
+<title id="title">Adarsh AG — Code meets craft</title><desc id="desc">Developer building expressive websites, creative Python tools, and useful experiments. Animated orbital artwork.</desc>
+<defs>
+ <radialGradient id="halo"><stop stop-color="#7755ff" stop-opacity=".26"/><stop offset="1" stop-color="#070b14" stop-opacity="0"/></radialGradient>
+ <linearGradient id="accent"><stop stop-color="#70f5db"/><stop offset=".5" stop-color="#80baff"/><stop offset="1" stop-color="#ba94ff"/></linearGradient>
+ <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#b8c9ef" stroke-opacity=".045"/></pattern>
+</defs>
+<style>
+ text{font-family:Arial,Helvetica,sans-serif} .mono{font-family:monospace}
+ .orbit{transform-origin:938px 236px;animation:spin 24s linear infinite}.reverse{animation-direction:reverse;animation-duration:36s}
+ .float{animation:float 7s ease-in-out infinite}.pulse{animation:pulse 4s ease-in-out infinite}
+ @keyframes spin{to{transform:rotate(360deg)}}@keyframes float{50%{transform:translateY(-9px)}}@keyframes pulse{50%{opacity:.45}}
+ @media(prefers-reduced-motion:reduce){.orbit,.float,.pulse{animation:none}}
+</style>
+<rect width="1200" height="480" rx="24" fill="#070b14"/>
+<rect width="1200" height="480" rx="24" fill="url(#grid)"/>
+<ellipse cx="930" cy="235" rx="320" ry="300" fill="url(#halo)"/>
+<rect x=".5" y=".5" width="1199" height="479" rx="24" fill="none" stroke="#263047"/>
+<path d="M48 44H1152" stroke="#263047"/><circle cx="51" cy="25" r="3" fill="#70f5db"/><circle cx="65" cy="25" r="3" fill="#80baff"/><circle cx="79" cy="25" r="3" fill="#ba94ff"/>
+<text x="1150" y="29" text-anchor="end" font-size="11" fill="#8593ac" letter-spacing="2" class="mono">ASURAA777 / DEVELOPER PORTFOLIO</text>
+<text x="64" y="105" font-size="13" fill="#70f5db" letter-spacing="4" class="mono">IDEAS → CODE → EXPERIENCE</text>
+<text x="59" y="192" font-size="82" font-weight="800" fill="#f3f6ff" letter-spacing="-4">ADARSH AG<tspan fill="#70f5db">.</tspan></text>
+<text x="64" y="251" font-size="36" font-weight="600" fill="url(#accent)" letter-spacing="-1">Code meets craft.</text>
+<text x="65" y="299" font-size="18" fill="#9baac2">Expressive interfaces. Creative tools. Useful experiments.</text>
+<g transform="translate(65 335)"><rect width="144" height="32" rx="16" fill="#102520" stroke="#285345"/><circle cx="17" cy="16" r="4" fill="#70f5db" class="pulse"/><text x="30" y="21" font-size="11" fill="#a7eedf" class="mono">ALWAYS BUILDING</text></g>
+<g fill="none" stroke="#485478"><circle cx="938" cy="236" r="153" stroke-opacity=".4"/><circle cx="938" cy="236" r="113" stroke-opacity=".3"/><path d="M748 236H1128M938 46V426" stroke-opacity=".2"/></g>
+<g class="orbit" fill="none"><ellipse cx="938" cy="236" rx="168" ry="72" transform="rotate(-35 938 236)" stroke="#70f5db" stroke-opacity=".6"/><circle cx="1076" cy="144" r="6" fill="#70f5db"/></g>
+<g class="orbit reverse" fill="none"><ellipse cx="938" cy="236" rx="168" ry="72" transform="rotate(35 938 236)" stroke="#b895ff" stroke-opacity=".6"/><circle cx="800" cy="144" r="5" fill="#b895ff"/></g>
+<g class="float"><path d="M938 161L1003 199V273L938 311L873 273V199Z" fill="#10192d" stroke="url(#accent)" stroke-width="1.5"/><path d="M873 199L938 237L1003 199M938 237V311" stroke="#52658c" fill="none"/><text x="938" y="226" text-anchor="middle" font-size="34" font-weight="700" fill="#e3eaff" class="mono">&lt;/&gt;</text></g>
+<path d="M64 414H1136" stroke="#263047"/>
+<text x="65" y="447" font-size="11" fill="#8494af" letter-spacing="2" class="mono">PYTHON / JAVASCRIPT / REACT / CREATIVE DEVELOPMENT</text>
+<text x="1135" y="447" text-anchor="end" font-size="11" fill="#70f5db" class="mono">EXPLORE BELOW ↓</text></svg>
