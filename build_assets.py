@@ -10,8 +10,9 @@ import math
 import random
 
 P = Path(__file__).parent
-A = P / 'assets'
-A.mkdir(exist_ok=True)
+SRC_ART = P / 'assets'
+A = SRC_ART / 'ghost'   # new folder = fresh URLs, so GitHub's image cache can't serve stale art
+A.mkdir(parents=True, exist_ok=True)
 
 # ── palette ────────────────────────────────────────────────────────────────
 NIGHT = '#07090c'
@@ -177,7 +178,7 @@ def hero():
     # hill + samurai
     b += '<path d="M540 640V606Q760 566 905 572Q1060 578 1200 546V640Z" fill="#08090b"/>'
     b += '<ellipse cx="905" cy="505" rx="260" ry="190" fill="url(#back)"/>'
-    img = base64.b64encode((A / 'samurai.webp').read_bytes()).decode()
+    img = base64.b64encode((SRC_ART / 'samurai.webp').read_bytes()).decode()
     b += f'<image x="745" y="138" width="300" height="450" preserveAspectRatio="xMidYMax meet" href="data:image/webp;base64,{img}"/>'
     b += '<ellipse cx="905" cy="586" rx="110" ry="9" fill="#000" opacity=".55"/>'
     # grass layers

@@ -4,23 +4,23 @@
 -->
 
 <p align="center">
-  <img src="assets/hero.svg" width="100%" alt="Adarsh AG — Honor the craft. Ship like a ghost. A blood moon over a pampas field, a lone ronin and drifting red leaves." />
+  <img src="assets/ghost/hero.svg" width="100%" alt="Adarsh AG — Honor the craft. Ship like a ghost. A blood moon over a pampas field, a lone ronin and drifting red leaves." />
 </p>
 
 <p align="center"><i>Cinematic web experiences. Creative Python tools. Useful experiments.<br/>Built with quiet focus, refined until the details stop arguing.</i></p>
 
 <p align="center">
-  <a href="https://adarsh-ag.site"><img src="assets/pill-site.svg" height="40" alt="Visit adarsh-ag.site" /></a>
-  <a href="https://github.com/ASURAA777?tab=repositories"><img src="assets/pill-tales.svg" height="40" alt="See all repositories" /></a>
-  <a href="https://github.com/ASURAA777"><img src="assets/pill-github.svg" height="40" alt="GitHub profile ASURAA777" /></a>
+  <a href="https://adarsh-ag.site"><img src="assets/ghost/pill-site.svg" height="40" alt="Visit adarsh-ag.site" /></a>
+  <a href="https://github.com/ASURAA777?tab=repositories"><img src="assets/ghost/pill-tales.svg" height="40" alt="See all repositories" /></a>
+  <a href="https://github.com/ASURAA777"><img src="assets/ghost/pill-github.svg" height="40" alt="GitHub profile ASURAA777" /></a>
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/adarshagofficial/"><img src="assets/pill-linkedin.svg" height="40" alt="Connect on LinkedIn" /></a>
-  <a href="mailto:adarshagadarsh@gmail.com"><img src="assets/pill-email.svg" height="40" alt="Send an email" /></a>
+  <a href="https://www.linkedin.com/in/adarshagofficial/"><img src="assets/ghost/pill-linkedin.svg" height="40" alt="Connect on LinkedIn" /></a>
+  <a href="mailto:adarshagadarsh@gmail.com"><img src="assets/ghost/pill-email.svg" height="40" alt="Send an email" /></a>
 </p>
 
-<img src="assets/h-way.svg" width="100%" alt="Chapter I — The Way of the Ghost" />
+<img src="assets/ghost/h-way.svg" width="100%" alt="Chapter I — The Way of the Ghost" />
 
 > *“A samurai fights with honor. A ghost fights to win.”*
 > &nbsp;&nbsp;I build things that ship — and I make them worth looking at.
@@ -48,26 +48,26 @@ I'm **Adarsh AG**. I live where useful software meets expressive design: cinemat
 | **Research & data** | Tool Atlas — mapping 100 app integrations into one explorable interface |
 | **Browser extensions** | Sender Insights — sender context right inside Gmail |
 
-<img src="assets/h-tales.svg" width="100%" alt="Chapter II — Tales of Tsushima, selected projects" />
+<img src="assets/ghost/h-tales.svg" width="100%" alt="Chapter II — Tales of Tsushima, selected projects" />
 
-<a href="https://github.com/ASURAA777/tool-atlas"><img src="assets/atlas.svg" width="49%" alt="Tool Atlas — a research interface for 100 app integrations. Python, research and data." /></a>
-<a href="https://github.com/ASURAA777/mayon-final"><img src="assets/mayon.svg" width="49%" alt="Mayon Shipping — a cinematic scroll-driven maritime website. React, GSAP and Lenis." /></a>
-<a href="https://github.com/ASURAA777/ascii-video-art"><img src="assets/ascii.svg" width="49%" alt="ASCII Video Art — video becomes colorized terminal art. Python, OpenCV and NumPy." /></a>
-<a href="https://github.com/ASURAA777/gmail-senderinsights"><img src="assets/gmail.svg" width="49%" alt="Sender Insights — sender context inside Gmail. A JavaScript browser extension." /></a>
+<a href="https://github.com/ASURAA777/tool-atlas"><img src="assets/ghost/atlas.svg" width="49%" alt="Tool Atlas — a research interface for 100 app integrations. Python, research and data." /></a>
+<a href="https://github.com/ASURAA777/mayon-final"><img src="assets/ghost/mayon.svg" width="49%" alt="Mayon Shipping — a cinematic scroll-driven maritime website. React, GSAP and Lenis." /></a>
+<a href="https://github.com/ASURAA777/ascii-video-art"><img src="assets/ghost/ascii.svg" width="49%" alt="ASCII Video Art — video becomes colorized terminal art. Python, OpenCV and NumPy." /></a>
+<a href="https://github.com/ASURAA777/gmail-senderinsights"><img src="assets/ghost/gmail.svg" width="49%" alt="Sender Insights — sender context inside Gmail. A JavaScript browser extension." /></a>
 
 **Side tales:** [Password Strength Analyzer](https://github.com/ASURAA777/Advanced-Password-Strength-Analyzer) · [BMI Calculator](https://github.com/ASURAA777/Advanced-Tkinter-Bmi-Calculator)
 
-<img src="assets/h-stances.svg" width="100%" alt="Chapter III — Stances, the tech stack" />
+<img src="assets/ghost/h-stances.svg" width="100%" alt="Chapter III — Stances, the tech stack" />
 
-<img src="assets/stone.svg" width="49%" alt="Stone stance — Python, Tkinter, automation" />
-<img src="assets/water.svg" width="49%" alt="Water stance — JavaScript, TypeScript, browser extensions" />
-<img src="assets/wind.svg" width="49%" alt="Wind stance — React, Vite, GSAP, Lenis" />
-<img src="assets/moon.svg" width="49%" alt="Moon stance — OpenCV, NumPy, data tools" />
+<img src="assets/ghost/stone.svg" width="49%" alt="Stone stance — Python, Tkinter, automation" />
+<img src="assets/ghost/water.svg" width="49%" alt="Water stance — JavaScript, TypeScript, browser extensions" />
+<img src="assets/ghost/wind.svg" width="49%" alt="Wind stance — React, Vite, GSAP, Lenis" />
+<img src="assets/ghost/moon.svg" width="49%" alt="Moon stance — OpenCV, NumPy, data tools" />
 
-<img src="assets/h-ledger.svg" width="100%" alt="Chapter IV — The Ghost's Ledger, GitHub activity" />
+<img src="assets/ghost/h-ledger.svg" width="100%" alt="Chapter IV — The Ghost's Ledger, GitHub activity" />
 
 <p align="center">
-  <img src="assets/ledger.svg" width="100%" alt="GitHub stats: repositories, stars, followers, years on GitHub and languages used." />
+  <img src="assets/ghost/ledger.svg" width="100%" alt="GitHub stats: repositories, stars, followers, years on GitHub and languages used." />
 </p>
 
 <p align="center">
@@ -82,7 +82,7 @@ I'm **Adarsh AG**. I live where useful software meets expressive design: cinemat
   </picture>
 </p>
 
-<img src="assets/footer.svg" width="100%" alt="Haiku: Wind through pampas grass — one clean commit, then silence. Dawn. The build runs green." />
+<img src="assets/ghost/footer.svg" width="100%" alt="Haiku: Wind through pampas grass — one clean commit, then silence. Dawn. The build runs green." />
 
 <p align="center"><sub>Adarsh AG · <a href="https://github.com/ASURAA777">@ASURAA777</a> · <a href="https://adarsh-ag.site">adarsh-ag.site</a></sub></p>
 

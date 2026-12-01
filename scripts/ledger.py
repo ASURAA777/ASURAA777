@@ -12,7 +12,7 @@ from html import escape
 from pathlib import Path
 
 USER = os.environ.get('GH_USER') or os.environ.get('GITHUB_REPOSITORY_OWNER') or 'ASURAA777'
-OUT = Path(__file__).resolve().parent.parent / 'assets' / 'ledger.svg'
+OUT = Path(__file__).resolve().parent.parent / 'assets' / 'ghost' / 'ledger.svg'
 GOLD, BLOOD, PAMPAS, BONE = '#e2b25c', '#c2272d', '#efe4c8', '#d8d0bd'
 LANG_COLORS = [GOLD, BLOOD, '#79a6c0', '#b9cba0', '#e8503a', '#c9b27a', '#8f938f']
 

@@ -1,7 +1,7 @@
 name: Ghost refresh
 
 # Refreshes the live parts of the profile:
-#   1. assets/ledger.svg  – stats banner generated from the public GitHub API
+#   1. assets/ghost/ledger.svg  – stats banner generated from the public GitHub API
 #   2. `output` branch    – Ghost-coloured contribution snake (snake-dark.svg / snake-light.svg)
 on:
   schedule:
@@ -31,7 +31,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/ledger.svg
+          git add assets/ghost/ledger.svg
           git diff --cached --quiet || (git commit -m "chore: refresh ghost ledger" && git push)
 
   snake:
