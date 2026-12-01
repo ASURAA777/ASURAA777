@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/hero.svg" width="100%" alt="Adarsh AG — Code meets craft. Python, JavaScript, React and creative development." />
+  <img src="assets/hero.svg" width="100%" alt="Adarsh AG — Quiet focus. Unmistakable craft. Animated ink landscape with drifting red leaves." />
 </p>
 
 <p align="center">
@@ -8,11 +8,11 @@
   <a href="https://github.com/ASURAA777?tab=repositories">All repositories ↗</a>
 </p>
 
-### A little about me
+### The developer’s path
 
 I'm **Adarsh AG**, building at the intersection of useful software and expressive design. My projects range from cinematic React experiences to Python-powered creative tools and research interfaces.
 
-I like taking an idea beyond “it works”—exploring how it looks, moves, and feels to use.
+Quiet focus. Deliberate motion. Details that matter. I turn curiosity into software, then refine how it looks, moves, and feels to use.
 
 ### Selected work
 
@@ -41,6 +41,15 @@ I like taking an idea beyond “it works”—exploring how it looks, moves, and
 
 <br />
 
-<img src="assets/signal.svg" width="100%" alt="Build with intent. Refine every detail. Keep exploring." />
+<img src="assets/signal.svg" width="100%" alt="Follow the curiosity. Leave something worth discovering." />
 
 <p align="center"><sub>Adarsh AG · <a href="https://github.com/ASURAA777">@ASURAA777</a> · <a href="assets/hero-static.svg">View still artwork</a></sub></p>
+
+<details>
+<summary>Behind the visual direction</summary>
+
+Inspired by **Ghost of Tsushima**: wind-driven motion, white pampas fields, red leaves, and cinematic contrast. Original SVG artwork in ivory, vermilion, and ink, with reduced-motion support.
+
+Art references from Sucker Punch: [Crafting the world of Tsushima](https://blog.playstation.com/2020/07/09/crafting-the-world-of-tsushima/) · [Wind and visual effects](https://blog.playstation.com/2021/01/12/how-stunning-visual-effects-bring-ghost-of-tsushima-to-life/) · [Red leaves and visual storytelling](https://blog.playstation.com/2018/06/11/mud-blood-and-steel-ghost-of-tsushima-gameplay-debut/).
+
+</details>

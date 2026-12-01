@@ -1,46 +1,47 @@
 from pathlib import Path
 from html import escape
-p=Path(__file__).parent
-A=p/'assets'
-A.mkdir(exist_ok=True)
-head='''<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="480" viewBox="0 0 1200 480" role="img" aria-labelledby="title desc">
-<title id="title">Adarsh AG — Code meets craft</title><desc id="desc">Developer building expressive websites, creative Python tools, and useful experiments. Animated orbital artwork.</desc>
-<defs>
- <radialGradient id="halo"><stop stop-color="#7755ff" stop-opacity=".26"/><stop offset="1" stop-color="#070b14" stop-opacity="0"/></radialGradient>
- <linearGradient id="accent"><stop stop-color="#70f5db"/><stop offset=".5" stop-color="#80baff"/><stop offset="1" stop-color="#ba94ff"/></linearGradient>
- <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#b8c9ef" stroke-opacity=".045"/></pattern>
-</defs>
-<style>
- text{font-family:Arial,Helvetica,sans-serif} .mono{font-family:monospace}
- .orbit{transform-origin:938px 236px;animation:spin 24s linear infinite}.reverse{animation-direction:reverse;animation-duration:36s}
- .float{animation:float 7s ease-in-out infinite}.pulse{animation:pulse 4s ease-in-out infinite}
- @keyframes spin{to{transform:rotate(360deg)}}@keyframes float{50%{transform:translateY(-9px)}}@keyframes pulse{50%{opacity:.45}}
- @media(prefers-reduced-motion:reduce){.orbit,.float,.pulse{animation:none}}
-</style>
-<rect width="1200" height="480" rx="24" fill="#070b14"/>
-<rect width="1200" height="480" rx="24" fill="url(#grid)"/>
-<ellipse cx="930" cy="235" rx="320" ry="300" fill="url(#halo)"/>
-<rect x=".5" y=".5" width="1199" height="479" rx="24" fill="none" stroke="#263047"/>
-<path d="M48 44H1152" stroke="#263047"/><circle cx="51" cy="25" r="3" fill="#70f5db"/><circle cx="65" cy="25" r="3" fill="#80baff"/><circle cx="79" cy="25" r="3" fill="#ba94ff"/>
-<text x="1150" y="29" text-anchor="end" font-size="11" fill="#8593ac" letter-spacing="2" class="mono">ASURAA777 / DEVELOPER PORTFOLIO</text>
-<text x="64" y="105" font-size="13" fill="#70f5db" letter-spacing="4" class="mono">IDEAS → CODE → EXPERIENCE</text>
-<text x="59" y="192" font-size="82" font-weight="800" fill="#f3f6ff" letter-spacing="-4">ADARSH AG<tspan fill="#70f5db">.</tspan></text>
-<text x="64" y="251" font-size="36" font-weight="600" fill="url(#accent)" letter-spacing="-1">Code meets craft.</text>
-<text x="65" y="299" font-size="18" fill="#9baac2">Expressive interfaces. Creative tools. Useful experiments.</text>
-<g transform="translate(65 335)"><rect width="144" height="32" rx="16" fill="#102520" stroke="#285345"/><circle cx="17" cy="16" r="4" fill="#70f5db" class="pulse"/><text x="30" y="21" font-size="11" fill="#a7eedf" class="mono">ALWAYS BUILDING</text></g>
-<g fill="none" stroke="#485478"><circle cx="938" cy="236" r="153" stroke-opacity=".4"/><circle cx="938" cy="236" r="113" stroke-opacity=".3"/><path d="M748 236H1128M938 46V426" stroke-opacity=".2"/></g>
-<g class="orbit" fill="none"><ellipse cx="938" cy="236" rx="168" ry="72" transform="rotate(-35 938 236)" stroke="#70f5db" stroke-opacity=".6"/><circle cx="1076" cy="144" r="6" fill="#70f5db"/></g>
-<g class="orbit reverse" fill="none"><ellipse cx="938" cy="236" rx="168" ry="72" transform="rotate(35 938 236)" stroke="#b895ff" stroke-opacity=".6"/><circle cx="800" cy="144" r="5" fill="#b895ff"/></g>
-<g class="float"><path d="M938 161L1003 199V273L938 311L873 273V199Z" fill="#10192d" stroke="url(#accent)" stroke-width="1.5"/><path d="M873 199L938 237L1003 199M938 237V311" stroke="#52658c" fill="none"/><text x="938" y="226" text-anchor="middle" font-size="34" font-weight="700" fill="#e3eaff" class="mono">&lt;/&gt;</text></g>
-<path d="M64 414H1136" stroke="#263047"/>
-<text x="65" y="447" font-size="11" fill="#8494af" letter-spacing="2" class="mono">PYTHON / JAVASCRIPT / REACT / CREATIVE DEVELOPMENT</text>
-<text x="1135" y="447" text-anchor="end" font-size="11" fill="#70f5db" class="mono">EXPLORE BELOW ↓</text></svg>'''
-(A/'hero.svg').write_text(head)
-# A static twin is available for readers who prefer no motion.
-(A/'hero-static.svg').write_text(head.replace('<style>','<style>*{animation:none!important}'))
-projects=[('01','TOOL ATLAS','A research interface for 100 app integrations.','PYTHON · RESEARCH · DATA','atlas','#70f5db'),('02','MAYON SHIPPING','A cinematic, scroll-driven maritime website.','REACT · GSAP · LENIS','mayon','#b895ff'),('03','ASCII VIDEO ART','Video becomes colorized art in the terminal.','PYTHON · OPENCV · NUMPY','ascii','#80baff'),('04','SENDER INSIGHTS','Sender context, right inside the Gmail UI.','JAVASCRIPT · BROWSER EXTENSION','gmail','#f0bc7c')]
-for n,title,desc,stack,slug,color in projects:
- svg=f'''<svg xmlns="http://www.w3.org/2000/svg" width="580" height="210" viewBox="0 0 580 210" role="img" aria-labelledby="title"><title id="title">{escape(title)} — {escape(desc)}</title><rect x="1" y="1" width="578" height="208" rx="16" fill="#0b101c" stroke="#263047"/><path d="M26 1H150" stroke="{color}" stroke-width="2"/><text x="28" y="39" fill="{color}" font-family="monospace" font-size="12" letter-spacing="2">SELECTED WORK / {n}</text><text x="545" y="42" text-anchor="end" fill="{color}" font-family="Arial" font-size="24">↗</text><text x="28" y="88" fill="#f3f6ff" font-family="Arial" font-size="29" font-weight="700">{title}</text><text x="28" y="121" fill="#a2b0c6" font-family="Arial" font-size="16">{desc}</text><path d="M28 146H552" stroke="#263047"/><text x="28" y="179" fill="{color}" font-family="monospace" font-size="12" letter-spacing="1">{stack}</text></svg>'''
- (A/f'{slug}.svg').write_text(svg)
-(A/'signal.svg').write_text('''<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="84" viewBox="0 0 1200 84" role="img" aria-label="Build with intent. Refine every detail. Keep exploring."><defs><linearGradient id="g"><stop stop-color="#70f5db"/><stop offset="1" stop-color="#b895ff"/></linearGradient></defs><style>.trace{stroke-dasharray:90 1110;animation:flow 8s linear infinite}@keyframes flow{to{stroke-dashoffset:-1200}}@media(prefers-reduced-motion:reduce){.trace{animation:none}}</style><path d="M0 10H1200" stroke="#263047"/><path class="trace" d="M0 10H1200" stroke="url(#g)" stroke-width="2"/><text x="600" y="54" text-anchor="middle" fill="#8e9cb5" font-family="monospace" font-size="14" letter-spacing="2">BUILD WITH INTENT. REFINE EVERY DETAIL. KEEP EXPLORING.</text></svg>''')
-print('Generated seven self-contained SVG assets.')
+import random
+P=Path(__file__).parent; A=P/'assets'; A.mkdir(exist_ok=True)
+IVORY='#f5f1e8'; INK='#202321'; RED='#b52b2d'
+STYLE='''<style>text{font-family:Arial,Helvetica,sans-serif}.serif{font-family:Georgia,'Times New Roman',serif}.mono{font-family:monospace}.leaf{animation:drift 15s linear infinite}.wind{stroke-dasharray:130 950;animation:wind 16s linear infinite}.grass{transform-box:fill-box;transform-origin:bottom center;animation:sway 6s ease-in-out infinite alternate}.mist{animation:mist 12s ease-in-out infinite alternate}@keyframes drift{0%{transform:translate(-100px,-15px) rotate(-15deg);opacity:0}10%,85%{opacity:.85}100%{transform:translate(250px,65px) rotate(65deg);opacity:0}}@keyframes wind{to{stroke-dashoffset:-1080}}@keyframes sway{to{transform:skewX(7deg)}}@keyframes mist{to{transform:translateX(45px);opacity:.35}}@media(prefers-reduced-motion:reduce){*{animation:none!important}}</style>'''
+def svg(w,h,title,body):
+ return f'<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}" role="img" aria-labelledby="title"><title id="title">{escape(title)}</title>{STYLE}{body}</svg>'
+leaf='<path d="M0-11L3-4L9-7L7 0L13 2L5 5L4 11L0 7L-5 11L-4 4L-12 1L-6-2L-8-8L-2-5Z" fill="#b52b2d"/>'
+r=random.Random(777)
+paper=''.join(f'<circle cx="{r.randrange(1200)}" cy="{r.randrange(560)}" r="{r.choice([.5,.7,1])}" fill="#574d40" opacity=".10"/>' for _ in range(500))
+body=f'''<rect width="1200" height="560" fill="{IVORY}"/>{paper}
+<rect x="20" y="20" width="1160" height="520" fill="none" stroke="#ccc4b5"/>
+<circle cx="937" cy="214" r="133" fill="{RED}"/><circle cx="937" cy="214" r="142" fill="none" stroke="{RED}" stroke-opacity=".18"/>
+<path d="M560 418L703 264L766 324L854 238L1021 394L1130 281L1200 352V560H560Z" fill="#a4a59b" opacity=".3"/>
+<path d="M510 461L700 355L795 397L903 306L1024 399L1132 352L1200 405V560H510Z" fill="#6b766f" opacity=".35"/>
+<path d="M650 480Q779 395 899 422T1200 411V560H650Z" fill="#343e38" opacity=".7"/>
+<g class="mist" fill="none" stroke="{IVORY}" stroke-width="20" opacity=".6"><path d="M620 398Q861 360 1210 398"/><path d="M590 444Q834 412 1270 444"/></g>
+<g fill="none" stroke="#817e70" stroke-width="1" opacity=".35"><path class="wind" d="M520 110Q820 60 1190 120"/><path class="wind" d="M530 345Q820 280 1190 330"/></g>
+<!-- Original lone traveller silhouette, drawn for this profile. -->
+<g fill="{INK}"><path d="M945 302L957 286L976 283L998 301Z"/><path d="M957 304Q971 299 980 306L977 325L960 325Z"/><path d="M955 325Q969 317 982 326L997 379L980 390L988 436L975 439L964 391L956 440L943 440L947 385L936 377Z"/><path d="M947 335L919 371L926 376L957 350Z"/><path d="M980 333L1000 362L991 368L974 346Z"/><path d="M973 367L1044 420L1040 423L967 374Z"/></g>
+<path class="grass" d="M958 328Q1008 316 1045 332L1015 336L1030 346Q998 333 972 340Z" fill="{RED}"/>
+<text x="64" y="65" font-size="12" letter-spacing="4" fill="{RED}" class="mono">ASURAA777 / THE DEVELOPER'S PATH</text>
+<path d="M64 97H154" stroke="{RED}" stroke-width="3"/>
+<text x="59" y="198" font-size="83" font-weight="700" letter-spacing="-3" class="serif" fill="{INK}">ADARSH</text>
+<text x="60" y="280" font-size="83" font-weight="700" class="serif" fill="{INK}">AG<tspan fill="{RED}">.</tspan></text>
+<text x="65" y="328" font-size="24" class="serif" fill="{INK}">Quiet focus. Unmistakable craft.</text>
+<text x="65" y="369" font-size="15" fill="#5b5e55">Expressive interfaces. Creative tools.</text>
+<text x="65" y="393" font-size="15" fill="#5b5e55">Built with intent. Refined through iteration.</text>
+<rect x="65" y="425" width="45" height="45" fill="{RED}"/><text x="87" y="454" text-anchor="middle" fill="{IVORY}" font-size="20" class="serif">AG</text>
+<text x="127" y="445" font-size="11" letter-spacing="2" fill="{INK}" class="mono">PYTHON / JAVASCRIPT / REACT</text><text x="127" y="466" font-size="11" letter-spacing="2" fill="#6e7168" class="mono">ALWAYS LEARNING. ALWAYS BUILDING.</text>
+'''
+for i in range(26):
+ x=650+i*24; h=r.randrange(32,92)
+ body+=f'<g transform="translate({x} 530)"><g class="grass" style="animation-delay:-{i%6}s"><path d="M0 0Q-8 -{h//2} 12 -{h}" stroke="#7b806f" fill="none"/><path d="M12 -{h}Q-5 -{h-5} 3 -{h-27}Q20 -{h-18} 12 -{h}" fill="#e5dfcf"/></g></g>'
+for i,(x,y,s) in enumerate([(710,120,.7),(1050,85,.9),(785,220,.55),(1040,320,.6),(690,420,.5),(930,90,.4)]):
+ body+=f'<g transform="translate({x} {y}) scale({s})"><g class="leaf" style="animation-delay:-{i*2.3}s">{leaf}</g></g>'
+body+=f'<path d="M40 513H1160" stroke="#b1aa9b" stroke-width=".6"/><text x="64" y="538" fill="#5b5e55" font-size="10" letter-spacing="3" class="mono">FOLLOW THE CURIOSITY</text><text x="1135" y="538" text-anchor="end" fill="{RED}" font-size="10" letter-spacing="2" class="mono">SELECTED WORK ↓</text>'
+hero=svg(1200,560,'Adarsh AG — Quiet focus. Unmistakable craft. Wind, red leaves and an ink landscape.',body)
+(A/'hero.svg').write_text(hero);(A/'hero-static.svg').write_text(hero.replace('<style>','<style>*{animation:none!important}'))
+projects=[('01','TOOL ATLAS','Mapping 100 app integrations.','PYTHON / RESEARCH / DATA','atlas'),('02','MAYON SHIPPING','A cinematic maritime web experience.','REACT / GSAP / LENIS','mayon'),('03','ASCII VIDEO ART','Turning motion into terminal art.','PYTHON / OPENCV / NUMPY','ascii'),('04','SENDER INSIGHTS','Useful context, inside your inbox.','JAVASCRIPT / BROWSER EXTENSION','gmail')]
+for i,(n,title,desc,stack,slug) in enumerate(projects):
+ dark=i in [1,2]; bg=INK if dark else IVORY; fg=IVORY if dark else INK; muted='#c5c3b6' if dark else '#5b5e55'; accent='#e87b70' if dark else RED
+ b=f'<rect width="580" height="230" fill="{bg}"/><rect x="10" y="10" width="560" height="210" fill="none" stroke="{muted}" stroke-opacity=".3"/><path d="M30 28V65" stroke="{accent}" stroke-width="3"/><text x="44" y="47" font-size="11" letter-spacing="3" class="mono" fill="{accent}">CHAPTER {n} / SELECTED WORK</text><text x="30" y="108" font-size="31" class="serif" font-weight="700" fill="{fg}">{title}</text><text x="31" y="141" font-size="16" fill="{muted}">{desc}</text><path d="M30 166H550" stroke="{muted}" stroke-opacity=".3"/><text x="31" y="198" font-size="11" letter-spacing="1" class="mono" fill="{accent}">{stack}</text><text x="542" y="48" text-anchor="end" font-size="25" fill="{accent}">↗</text>'
+ (A/f'{slug}.svg').write_text(svg(580,230,title+' — '+desc,b))
+(A/'signal.svg').write_text(svg(1200,125,'Follow the curiosity. Leave something worth discovering.',f'<rect width="1200" height="125" fill="{INK}"/><path d="M40 25Q600 5 1160 25" stroke="#686c60" fill="none"/><path class="wind" d="M40 25Q600 5 1160 25" stroke="#e87b70" fill="none"/><text x="600" y="68" text-anchor="middle" class="serif" font-size="26" fill="{IVORY}">Follow the curiosity. Leave something worth discovering.</text><text x="600" y="99" text-anchor="middle" font-size="10" letter-spacing="4" class="mono" fill="#e87b70">ADARSH AG / ASURAA777</text>'))
+print('Built ivory, vermilion and ink theme: seven SVGs.')
