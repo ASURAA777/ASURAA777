@@ -13,10 +13,11 @@
   <a href="https://adarsh-ag.site"><img src="assets/pill-site.svg" height="40" alt="Visit adarsh-ag.site" /></a>
   <a href="https://github.com/ASURAA777?tab=repositories"><img src="assets/pill-tales.svg" height="40" alt="See all repositories" /></a>
   <a href="https://github.com/ASURAA777"><img src="assets/pill-github.svg" height="40" alt="GitHub profile ASURAA777" /></a>
-  <!-- Add more (copy a pill in build_assets.py, then uncomment):
-  <a href="https://linkedin.com/in/YOUR-HANDLE"><img src="assets/pill-linkedin.svg" height="40" alt="LinkedIn" /></a>
-  <a href="mailto:you@example.com"><img src="assets/pill-email.svg" height="40" alt="Email" /></a>
-  -->
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/adarshagofficial/"><img src="assets/pill-linkedin.svg" height="40" alt="Connect on LinkedIn" /></a>
+  <a href="mailto:adarshagadarsh@gmail.com"><img src="assets/pill-email.svg" height="40" alt="Send an email" /></a>
 </p>
 
 <img src="assets/h-way.svg" width="100%" alt="Chapter I — The Way of the Ghost" />

@@ -349,6 +349,8 @@ heading('ledger', 'CHAPTER IV', "THE GHOST'S LEDGER", '記', "Chapter IV — The
 pill('site', 'WEBSITE', 'adarsh-ag.site', 'Visit adarsh-ag.site')
 pill('tales', 'ALL TALES', 'repositories', 'See all repositories')
 pill('github', 'GITHUB', '@ASURAA777', 'GitHub profile ASURAA777')
+pill('linkedin', 'LINKEDIN', 'connect', 'Connect on LinkedIn')
+pill('email', 'EMAIL', 'say hello', 'Send an email')
 card('atlas', 'I', 'TOOL ATLAS', 'Mapping 100 app integrations.', 'PYTHON · RESEARCH · DATA', 'atlas', 'Tool Atlas — a research interface for 100 app integrations. Python, research and data.')
 card('mayon', 'II', 'MAYON SHIPPING', 'A cinematic maritime web experience.', 'REACT · GSAP · LENIS', 'mayon', 'Mayon Shipping — a cinematic scroll-driven maritime website. React, GSAP and Lenis.')
 card('ascii', 'III', 'ASCII VIDEO ART', 'Turning motion into terminal art.', 'PYTHON · OPENCV · NUMPY', 'ascii', 'ASCII Video Art — video becomes colorized terminal art. Python, OpenCV and NumPy.')
