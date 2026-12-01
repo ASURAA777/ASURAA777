@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/hero.svg" width="100%" alt="Adarsh AG — Quiet focus. Unmistakable craft. Animated ink landscape with drifting red leaves." />
+  <img src="assets/hero-ronin.svg" width="100%" alt="Adarsh AG — Quiet focus. Unmistakable craft. Animated ink landscape with drifting red leaves." />
 </p>
 
 <p align="center">

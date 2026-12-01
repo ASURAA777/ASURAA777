@@ -38,7 +38,7 @@ for i,(x,y,s) in enumerate([(710,120,.7),(1050,85,.9),(785,220,.55),(1040,320,.6
  body+=f'<g transform="translate({x} {y}) scale({s})"><g class="leaf" style="animation-delay:-{i*2.3}s">{leaf}</g></g>'
 body+=f'<path d="M40 513H1160" stroke="#b1aa9b" stroke-width=".6"/><text x="64" y="538" fill="#5b5e55" font-size="10" letter-spacing="3" class="mono">FOLLOW THE CURIOSITY</text><text x="1135" y="538" text-anchor="end" fill="{RED}" font-size="10" letter-spacing="2" class="mono">SELECTED WORK ↓</text>'
 hero=svg(1200,560,'Adarsh AG — Quiet focus. Unmistakable craft. Wind, red leaves and an ink landscape.',body)
-(A/'hero.svg').write_text(hero);(A/'hero-static.svg').write_text(hero.replace('<style>','<style>*{animation:none!important}'))
+(A/'hero.svg').write_text(hero);(A/'hero-ronin.svg').write_text(hero);(A/'hero-static.svg').write_text(hero.replace('<style>','<style>*{animation:none!important}'))
 projects=[('01','TOOL ATLAS','Mapping 100 app integrations.','PYTHON / RESEARCH / DATA','atlas'),('02','MAYON SHIPPING','A cinematic maritime web experience.','REACT / GSAP / LENIS','mayon'),('03','ASCII VIDEO ART','Turning motion into terminal art.','PYTHON / OPENCV / NUMPY','ascii'),('04','SENDER INSIGHTS','Useful context, inside your inbox.','JAVASCRIPT / BROWSER EXTENSION','gmail')]
 for i,(n,title,desc,stack,slug) in enumerate(projects):
  dark=i in [1,2]; bg=INK if dark else IVORY; fg=IVORY if dark else INK; muted='#c5c3b6' if dark else '#5b5e55'; accent='#e87b70' if dark else RED
