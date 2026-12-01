@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="580" height="190" viewBox="0 0 580 190" role="img" aria-labelledby="t"><title id="t">Wind stance — React, Vite, GSAP, Lenis</title><style>
+text{font-family:Georgia,'Times New Roman',serif}
+.sans{font-family:'Segoe UI',Arial,Helvetica,sans-serif}
+.mono{font-family:'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace}
+.jp{font-family:'Yu Mincho','Hiragino Mincho ProN','Noto Serif CJK JP','MS Mincho',serif}
+.leaf{animation:drift 18s linear infinite}
+.tumble{transform-box:fill-box;transform-origin:center;animation:tumble 2.6s ease-in-out infinite alternate}
+.sway{transform-box:fill-box;transform-origin:50% 100%;animation:sway 5s ease-in-out infinite alternate}
+.wind{stroke-dasharray:150 1100;animation:wind 14s linear infinite}
+.fog{animation:fog 24s ease-in-out infinite alternate}
+.pulse{animation:pulse 7s ease-in-out infinite alternate}
+.tw{animation:tw 4s ease-in-out infinite alternate}
+.ember{animation:ember 9s ease-out infinite}
+.glint{animation:glint 8s ease-in-out infinite}
+@keyframes drift{0%{transform:translate(0,0) rotate(0);opacity:0}8%{opacity:1}92%{opacity:1}100%{transform:translate(780px,340px) rotate(400deg);opacity:0}}
+@keyframes tumble{from{transform:scale(1,.3) rotate(-25deg)}to{transform:scale(1,1) rotate(25deg)}}
+@keyframes sway{from{transform:skewX(-3deg)}to{transform:skewX(7deg)}}
+@keyframes wind{from{stroke-dashoffset:260}to{stroke-dashoffset:-1250}}
+@keyframes fog{to{transform:translateX(80px)}}
+@keyframes pulse{from{opacity:.72}to{opacity:1}}
+@keyframes tw{from{opacity:.1}to{opacity:.95}}
+@keyframes ember{0%{transform:translate(0,0);opacity:0}15%{opacity:.9}100%{transform:translate(70px,-190px);opacity:0}}
+@keyframes glint{0%{transform:translateX(-320px);opacity:0}6%{opacity:1}42%{transform:translateX(1300px);opacity:1}48%,100%{transform:translateX(1300px);opacity:0}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style><defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#14181d"/><stop offset="1" stop-color="#0a0c0f"/></linearGradient>
+<radialGradient id="gl" cx=".9" cy=".5" r=".6"><stop offset="0" stop-color="#b9cba0" stop-opacity=".25"/><stop offset="1" stop-color="#b9cba0" stop-opacity="0"/></radialGradient></defs><rect width="580" height="190" rx="6" fill="url(#bg)"/><rect width="580" height="190" rx="6" fill="url(#gl)"/><text x="570" y="165" text-anchor="end" font-size="170" class="jp" fill="#b9cba0" fill-opacity=".13">風</text><rect x=".75" y=".75" width="578.5" height="188.5" rx="6" fill="none" stroke="#b9cba0" stroke-opacity=".35"/><path d="M30 28V58" stroke="#b9cba0" stroke-width="3"/><text x="44" y="41" font-size="12" letter-spacing="4" class="mono" fill="#b9cba0">WIND STANCE</text><text x="30" y="92" font-size="21" font-style="italic" fill="#efe4c8">Fast, fluid, always in motion.</text><rect x="30" y="122" width="63.5" height="30" rx="15" fill="#000" fill-opacity=".4" stroke="#b9cba0" stroke-opacity=".7"/><text x="61.8" y="142" text-anchor="middle" font-size="11.5" letter-spacing="1.4" class="mono" fill="#efe4c8">REACT</text><rect x="103.5" y="122" width="55.6" height="30" rx="15" fill="#000" fill-opacity=".4" stroke="#b9cba0" stroke-opacity=".7"/><text x="131.3" y="142" text-anchor="middle" font-size="11.5" letter-spacing="1.4" class="mono" fill="#efe4c8">VITE</text><rect x="169.1" y="122" width="55.6" height="30" rx="15" fill="#000" fill-opacity=".4" stroke="#b9cba0" stroke-opacity=".7"/><text x="196.9" y="142" text-anchor="middle" font-size="11.5" letter-spacing="1.4" class="mono" fill="#efe4c8">GSAP</text><rect x="234.7" y="122" width="63.5" height="30" rx="15" fill="#000" fill-opacity=".4" stroke="#b9cba0" stroke-opacity=".7"/><text x="266.4" y="142" text-anchor="middle" font-size="11.5" letter-spacing="1.4" class="mono" fill="#efe4c8">LENIS</text></svg>

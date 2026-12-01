@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="254" height="40" viewBox="0 0 254 40" role="img" aria-labelledby="t"><title id="t">See all repositories</title><style>
+text{font-family:Georgia,'Times New Roman',serif}
+.sans{font-family:'Segoe UI',Arial,Helvetica,sans-serif}
+.mono{font-family:'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace}
+.jp{font-family:'Yu Mincho','Hiragino Mincho ProN','Noto Serif CJK JP','MS Mincho',serif}
+.leaf{animation:drift 18s linear infinite}
+.tumble{transform-box:fill-box;transform-origin:center;animation:tumble 2.6s ease-in-out infinite alternate}
+.sway{transform-box:fill-box;transform-origin:50% 100%;animation:sway 5s ease-in-out infinite alternate}
+.wind{stroke-dasharray:150 1100;animation:wind 14s linear infinite}
+.fog{animation:fog 24s ease-in-out infinite alternate}
+.pulse{animation:pulse 7s ease-in-out infinite alternate}
+.tw{animation:tw 4s ease-in-out infinite alternate}
+.ember{animation:ember 9s ease-out infinite}
+.glint{animation:glint 8s ease-in-out infinite}
+@keyframes drift{0%{transform:translate(0,0) rotate(0);opacity:0}8%{opacity:1}92%{opacity:1}100%{transform:translate(780px,340px) rotate(400deg);opacity:0}}
+@keyframes tumble{from{transform:scale(1,.3) rotate(-25deg)}to{transform:scale(1,1) rotate(25deg)}}
+@keyframes sway{from{transform:skewX(-3deg)}to{transform:skewX(7deg)}}
+@keyframes wind{from{stroke-dashoffset:260}to{stroke-dashoffset:-1250}}
+@keyframes fog{to{transform:translateX(80px)}}
+@keyframes pulse{from{opacity:.72}to{opacity:1}}
+@keyframes tw{from{opacity:.1}to{opacity:.95}}
+@keyframes ember{0%{transform:translate(0,0);opacity:0}15%{opacity:.9}100%{transform:translate(70px,-190px);opacity:0}}
+@keyframes glint{0%{transform:translateX(-320px);opacity:0}6%{opacity:1}42%{transform:translateX(1300px);opacity:1}48%,100%{transform:translateX(1300px);opacity:0}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style><defs></defs><rect x=".75" y=".75" width="252.5" height="38.5" rx="19.25" fill="#0d1014" stroke="#e2b25c" stroke-opacity=".55" stroke-width="1.5"/><path d="M20 12L26 20L20 28L14 20Z" fill="#c2272d"/><text x="38" y="25" font-size="11.5" letter-spacing="2.4" class="mono" fill="#e2b25c">ALL TALES</text><text x="119.60000000000001" y="25" font-size="11.5" letter-spacing="1" class="mono" fill="#d8d0bd">repositories</text></svg>
