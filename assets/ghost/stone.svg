@@ -3,6 +3,7 @@ text{font-family:Georgia,'Times New Roman',serif}
 .sans{font-family:'Segoe UI',Arial,Helvetica,sans-serif}
 .mono{font-family:'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace}
 .jp{font-family:'Yu Mincho','Hiragino Mincho ProN','Noto Serif CJK JP','MS Mincho',serif}
+.flap{transform-box:fill-box;transform-origin:0% 50%;animation:flap 4s ease-in-out infinite alternate}
 .leaf{animation:drift 18s linear infinite}
 .tumble{transform-box:fill-box;transform-origin:center;animation:tumble 2.6s ease-in-out infinite alternate}
 .sway{transform-box:fill-box;transform-origin:50% 100%;animation:sway 5s ease-in-out infinite alternate}
@@ -12,6 +13,7 @@ text{font-family:Georgia,'Times New Roman',serif}
 .tw{animation:tw 4s ease-in-out infinite alternate}
 .ember{animation:ember 9s ease-out infinite}
 .glint{animation:glint 8s ease-in-out infinite}
+@keyframes flap{from{transform:skewY(-2.5deg)}to{transform:skewY(3deg) scaleX(1.03)}}
 @keyframes drift{0%{transform:translate(0,0) rotate(0);opacity:0}8%{opacity:1}92%{opacity:1}100%{transform:translate(780px,340px) rotate(400deg);opacity:0}}
 @keyframes tumble{from{transform:scale(1,.3) rotate(-25deg)}to{transform:scale(1,1) rotate(25deg)}}
 @keyframes sway{from{transform:skewX(-3deg)}to{transform:skewX(7deg)}}

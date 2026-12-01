@@ -8,6 +8,7 @@ from html import escape
 import base64
 import math
 import random
+from figure import figure
 
 P = Path(__file__).parent
 SRC_ART = P / 'assets'
@@ -31,6 +32,7 @@ text{font-family:Georgia,'Times New Roman',serif}
 .sans{font-family:'Segoe UI',Arial,Helvetica,sans-serif}
 .mono{font-family:'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace}
 .jp{font-family:'Yu Mincho','Hiragino Mincho ProN','Noto Serif CJK JP','MS Mincho',serif}
+.flap{transform-box:fill-box;transform-origin:0% 50%;animation:flap 4s ease-in-out infinite alternate}
 .leaf{animation:drift 18s linear infinite}
 .tumble{transform-box:fill-box;transform-origin:center;animation:tumble 2.6s ease-in-out infinite alternate}
 .sway{transform-box:fill-box;transform-origin:50% 100%;animation:sway 5s ease-in-out infinite alternate}
@@ -40,6 +42,7 @@ text{font-family:Georgia,'Times New Roman',serif}
 .tw{animation:tw 4s ease-in-out infinite alternate}
 .ember{animation:ember 9s ease-out infinite}
 .glint{animation:glint 8s ease-in-out infinite}
+@keyframes flap{from{transform:skewY(-2.5deg)}to{transform:skewY(3deg) scaleX(1.03)}}
 @keyframes drift{0%{transform:translate(0,0) rotate(0);opacity:0}8%{opacity:1}92%{opacity:1}100%{transform:translate(780px,340px) rotate(400deg);opacity:0}}
 @keyframes tumble{from{transform:scale(1,.3) rotate(-25deg)}to{transform:scale(1,1) rotate(25deg)}}
 @keyframes sway{from{transform:skewX(-3deg)}to{transform:skewX(7deg)}}
@@ -178,9 +181,7 @@ def hero():
     # hill + samurai
     b += '<path d="M540 640V606Q760 566 905 572Q1060 578 1200 546V640Z" fill="#08090b"/>'
     b += '<ellipse cx="905" cy="505" rx="260" ry="190" fill="url(#back)"/>'
-    img = base64.b64encode((SRC_ART / 'samurai.webp').read_bytes()).decode()
-    b += f'<image x="745" y="138" width="300" height="450" preserveAspectRatio="xMidYMax meet" href="data:image/webp;base64,{img}"/>'
-    b += '<ellipse cx="905" cy="586" rx="110" ry="9" fill="#000" opacity=".55"/>'
+    b += f'<g transform="translate(772 138) scale(.79)">{figure()}</g>'
     # grass layers
     b += pampas(r, 62, -10, W + 10, 618, 70, 160, '#4a3a2a', '#b49462', left_low=True, sw=1, op=.8)
     b += pampas(r, 84, -10, W + 10, 640, 90, 220, '#6b5638', '#d9c28d', left_low=True, sw=1.2)
@@ -214,7 +215,7 @@ def hero():
     # vertical kanji
     b += f'<text x="1138" y="102" text-anchor="middle" font-size="34" class="jp" fill="{GOLD}" fill-opacity=".75">冥</text><text x="1138" y="146" text-anchor="middle" font-size="34" class="jp" fill="{GOLD}" fill-opacity=".75">人</text>'
     b += f'<path d="M1138 162V200" stroke="{BLOOD}" stroke-width="2"/>'
-    save('hero.svg', svg(W, H, 'Adarsh AG — Honor the craft. Ship like a ghost. A blood moon over a pampas field, a lone ronin and drifting red leaves.', b, defs))
+    save('hero-v2.svg', svg(W, H, 'Adarsh AG — Honor the craft. Ship like a ghost. A blood moon over a pampas field, a lone ronin and drifting red leaves.', b, defs))
 
 
 # ── chapter headings ───────────────────────────────────────────────────────

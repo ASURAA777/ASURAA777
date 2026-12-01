@@ -4,7 +4,7 @@
 -->
 
 <p align="center">
-  <img src="assets/ghost/hero.svg" width="100%" alt="Adarsh AG — Honor the craft. Ship like a ghost. A blood moon over a pampas field, a lone ronin and drifting red leaves." />
+  <img src="assets/ghost/hero-v2.svg" width="100%" alt="Adarsh AG — Honor the craft. Ship like a ghost. A blood moon over a pampas field, a lone ronin and drifting red leaves." />
 </p>
 
 <p align="center"><i>Cinematic web experiences. Creative Python tools. Useful experiments.<br/>Built with quiet focus, refined until the details stop arguing.</i></p>
