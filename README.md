@@ -25,12 +25,12 @@
 > *“A samurai fights with honor. A ghost fights to win.”*
 > &nbsp;&nbsp;I build things that ship — and I make them worth looking at.
 
-I'm **Adarsh AG**. I live where useful software meets expressive design: cinematic React experiences, Python-powered creative tools and research interfaces. Quiet focus, deliberate motion, details that matter.
+I'm **Adarsh Anipakalu Giridhar (Adarsh AG)**. I live where useful software meets expressive design: cinematic React experiences, Python-powered creative tools and research interfaces. Quiet focus, deliberate motion, details that matter.
 
 - **Focus** · Scroll-driven web storytelling, creative programming, research & data interfaces
 - **Building** · Interfaces with personality and small tools that make hard things easy to read
 - **Stack** · Python · JavaScript · TypeScript · React
-- **Portfolio** · [Official Adarsh AG portfolio](https://adarshanipakalugiridhar.com/)
+- **Portfolio** · [Official portfolio of Adarsh Anipakalu Giridhar](https://adarshanipakalugiridhar.com/)
 <!-- Add if you like:  - **Based in** · City, Country   - **Open to** · freelance / collaborations -->
 
 | The code of the ghost | |
