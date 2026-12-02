@@ -10,7 +10,7 @@
 <p align="center"><i>Cinematic web experiences. Creative Python tools. Useful experiments.<br/>Built with quiet focus, refined until the details stop arguing.</i></p>
 
 <p align="center">
-  <a href="https://adarsh-ag.site"><img src="assets/ghost/pill-site.svg" height="40" alt="Visit adarsh-ag.site" /></a>
+  <a href="https://adarshanipakalugiridhar.com/"><img src="assets/ghost/pill-site.svg" height="40" alt="Visit the official Adarsh AG portfolio" /></a>
   <a href="https://github.com/ASURAA777?tab=repositories"><img src="assets/ghost/pill-tales.svg" height="40" alt="See all repositories" /></a>
   <a href="https://github.com/ASURAA777"><img src="assets/ghost/pill-github.svg" height="40" alt="GitHub profile ASURAA777" /></a>
 </p>
@@ -30,7 +30,7 @@ I'm **Adarsh AG**. I live where useful software meets expressive design: cinemat
 - **Focus** · Scroll-driven web storytelling, creative programming, research & data interfaces
 - **Building** · Interfaces with personality and small tools that make hard things easy to read
 - **Stack** · Python · JavaScript · TypeScript · React
-- **Portfolio** · [adarsh-ag.site](https://adarsh-ag.site)
+- **Portfolio** · [Official Adarsh AG portfolio](https://adarshanipakalugiridhar.com/)
 <!-- Add if you like:  - **Based in** · City, Country   - **Open to** · freelance / collaborations -->
 
 | The code of the ghost | |
@@ -84,7 +84,7 @@ I'm **Adarsh AG**. I live where useful software meets expressive design: cinemat
 
 <img src="assets/ghost/footer.svg" width="100%" alt="Haiku: Wind through pampas grass — one clean commit, then silence. Dawn. The build runs green." />
 
-<p align="center"><sub>Adarsh AG · <a href="https://github.com/ASURAA777">@ASURAA777</a> · <a href="https://adarsh-ag.site">adarsh-ag.site</a></sub></p>
+<p align="center"><sub>Adarsh AG · <a href="https://github.com/ASURAA777">@ASURAA777</a> · <a href="https://adarshanipakalugiridhar.com/">Official portfolio</a></sub></p>
 
 <details>
 <summary><sub>About this page</sub></summary>

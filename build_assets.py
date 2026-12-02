@@ -348,7 +348,7 @@ heading('way', 'CHAPTER I', 'THE WAY OF THE GHOST', '道', 'Chapter I — The Wa
 heading('tales', 'CHAPTER II', 'TALES OF TSUSHIMA', '物語', 'Chapter II — Tales of Tsushima, selected projects')
 heading('stances', 'CHAPTER III', 'STANCES', '構', 'Chapter III — Stances, the tech stack')
 heading('ledger', 'CHAPTER IV', "THE GHOST'S LEDGER", '記', "Chapter IV — The Ghost's Ledger, GitHub activity")
-pill('site', 'WEBSITE', 'adarsh-ag.site', 'Visit adarsh-ag.site')
+pill('site', 'WEBSITE', 'official portfolio', 'Visit the official Adarsh AG portfolio')
 pill('tales', 'ALL TALES', 'repositories', 'See all repositories')
 pill('github', 'GITHUB', '@ASURAA777', 'GitHub profile ASURAA777')
 pill('linkedin', 'LINKEDIN', 'connect', 'Connect on LinkedIn')
